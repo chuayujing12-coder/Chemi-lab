@@ -1,0 +1,5 @@
+{
+  "name": "ChemLab AI",
+  "description": "An intelligent virtual chemistry laboratory simulator that predicts reaction outcomes, mechanisms, and safety risks using scientific reasoning.",
+  "requestFramePermissions": []
+}
